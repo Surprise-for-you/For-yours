@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+      display: none;
+      animation: fade 1s ease;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <audio autoplay loop>
+    <source src="https://pagalnew.com/download320/12875" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <h1>Kalank ❤️ A Special Proposal 💝</h1>
+
+    <img src="https://media.tenor.com/4q9wV5jJ9VQAAAAi/cute-dog.gif" alt="Cute Dog" />
+
+    <div class="buttons">
+      <button id="yesBtn">YES 💖</button>
+      <button id="noBtn">NO 😅</button>
+    </div>
+
+    <div class="message" id="message">
+      Thank You For Accepting My Feelings ❤️
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+    const yesBtn = document.getElementById('yesBtn');
+    const message = document.getElementById('message');
+
+    noBtn.addEventListener('mouseover', () => {
+      const container = document.querySelector('.container');
+
+      const maxX = container.offsetWidth - noBtn.offsetWidth - 20;
+      const maxY = 120;
+
+      const randomX = Math.floor(Math.random() * maxX) - 40;
+      const randomY = Math.floor(Math.random() * maxY) - 20;
+
+      noBtn.style.left = `${randomX}px`;
+      noBtn.style.top = `${randomY}px`;
+    });
+
+    yesBtn.addEventListener('click', () => {
+      message.style.display = 'block';
+      yesBtn.innerHTML = '❤️';
+    });
+  </script>
+
+</body>
+</html>
